@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hcbsjima.github.io/residential-proxy-notes-431/sitemap.xml
